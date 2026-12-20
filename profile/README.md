@@ -15,4 +15,4 @@ VEXA builds AI-powered services, tools, and applications — including research 
 
 ---
 
-*Part of the Vemox / p1mo brand family.*
+*Part of the Vemox brand family.*
